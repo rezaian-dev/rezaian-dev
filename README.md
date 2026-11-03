@@ -57,7 +57,7 @@ The full stories, screenshots and numbers live on the portfolio — here's the s
 
 | Project | Focus | Live website | Source |
 |:--|:--|:--|:--|
-| 💎 **Nayeri Club** | Luxury watch storefront & membership · Better Auth, MongoDB, Express API, Capacitor Android app | [Visit site ↗](https://nayeri-club.vercel.app) | Private |
+| 💎 **Nayeri Club** | Luxury watch storefront & membership · Better Auth, MongoDB, Express API, Capacitor Android app | [Visit site ↗](https://nayeri-club.vercel.app) | [GitHub ↗](https://github.com/rezaian-dev/nayeri-club) |
 | 🌿 **Kiana Khorsand** | Psychotherapy platform · Jalali booking, client/admin dashboards, Better Auth, offline PWA | [Visit site ↗](https://kiana-khorsand.vercel.app) | [GitHub](https://github.com/rezaian-dev/kiana-khorsand) |
 | 🩺 **Doctor Booking** | Medical appointments · Next.js, MongoDB, Redis, Playwright | [Visit site ↗](https://doctor-booking-dusky-nine.vercel.app) | [GitHub](https://github.com/rezaian-dev/doctor-booking) |
 | 🏠 **Saghfinoo** | RTL real-estate platform · React, Vite, interactive maps | [Visit site ↗](https://saghfinoo.netlify.app) | [GitHub](https://github.com/rezaian-dev/saghfinoo) |
