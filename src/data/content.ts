@@ -137,7 +137,6 @@ const fa = {
         stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "MongoDB", "Better Auth", "Express", "Capacitor"],
         metrics: [],
         demo: "https://nayeri-club.vercel.app",
-        github: "https://github.com/rezaian-dev/nayeri-club",
         accent: "#8b5cf6",
       },
       {
@@ -544,7 +543,6 @@ const en: Content = {
         stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "MongoDB", "Better Auth", "Express", "Capacitor"],
         metrics: [],
         demo: "https://nayeri-club.vercel.app",
-        github: "https://github.com/rezaian-dev/nayeri-club",
         accent: "#8b5cf6",
       },
       {
