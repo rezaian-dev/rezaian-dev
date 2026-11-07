@@ -55,7 +55,7 @@ const fa = {
     liveWebsite: "مشاهدهٔ سایت",
     readOnline: "مطالعهٔ آنلاین",
     clientProject: "پروژهٔ کارفرما",
-    privateSource: "سورس‌کد این پروژه طبق قرارداد با کارفرما خصوصیه.",
+    privateSource: "سورس‌کد این پروژه خصوصی است.",
     sendEmail: "ارسال ایمیل",
     theme: "تغییر تم",
     language: "English",
@@ -94,7 +94,7 @@ const fa = {
     floatB: { value: "۳+", label: "سال تجربهٔ واقعی" },
     stats: [
       { value: "۳+", label: "سال تجربه" },
-      { value: "۵", label: "پروژه با نسخهٔ زنده" },
+      { value: "۶", label: "پروژه با نسخهٔ زنده" },
       { value: "۱۰۰", label: "امتیاز SEO" },
       { value: "۵", label: "کتاب فنی فارسی" },
     ],
@@ -125,6 +125,20 @@ const fa = {
     title: "پروژه‌های منتخب",
     description: "چند تا کار که از ایده تا دیپلوی خودم جلو بردم — نه دمو، نه قالب آماده.",
     items: [
+      {
+        slug: "nayeri-club",
+        title: "نیر‌ی کلاب",
+        subtitle: "فروشگاه و باشگاه عضویت گالری ساعت",
+        type: "Full-Stack · E-commerce",
+        description:
+          "ویترین ساعت‌های لوکس با جزئیات فنی هر قطعه، علاقه‌مندی‌ها، سفارش‌ها، گارانتی و اعلان‌ها در یک حساب کاربری. احراز هویت با Better Auth و داده‌ها در MongoDB؛ تم تاریک و روشن با رابط کاملاً راست‌به‌چپ، ناوبری پایین موبایل و نسخهٔ اندروید با Capacitor.",
+        image: "/images/projects/nayeri-club.jpg",
+        size: { w: 1122, h: 1402 },
+        stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "MongoDB", "Better Auth", "Express", "Capacitor"],
+        metrics: [],
+        demo: "https://nayeri-club.vercel.app",
+        accent: "#8b5cf6",
+      },
       {
         slug: "kiana-khorsand",
         title: "کیانا خرسند",
@@ -447,7 +461,7 @@ const en: Content = {
     liveWebsite: "Live Website",
     readOnline: "Read Online",
     clientProject: "Client Work",
-    privateSource: "Source is private under client agreement.",
+    privateSource: "The source code for this project is private.",
     sendEmail: "Send Email",
     theme: "Toggle theme",
     language: "فارسی",
@@ -486,7 +500,7 @@ const en: Content = {
     floatB: { value: "3+", label: "Years of Experience" },
     stats: [
       { value: "3+", label: "Years Experience" },
-      { value: "5", label: "Projects with Live Sites" },
+      { value: "6", label: "Projects with Live Sites" },
       { value: "100", label: "SEO Score" },
       { value: "5", label: "Persian Tech Books" },
     ],
@@ -517,6 +531,20 @@ const en: Content = {
     title: "Selected Projects",
     description: "A few things I've taken from idea to deployment myself — no demos, no templates.",
     items: [
+      {
+        slug: "nayeri-club",
+        title: "Nayeri Club",
+        subtitle: "Luxury watch boutique with a membership club",
+        type: "Full-Stack · E-commerce",
+        description:
+          "A luxury watch storefront with per-piece technical details, wishlists, orders, warranty tracking and notifications in one account area. Authentication with Better Auth, data in MongoDB, a light and dark theme, a bottom dock on mobile and an Android build made with Capacitor.",
+        image: "/images/projects/nayeri-club.jpg",
+        size: { w: 1122, h: 1402 },
+        stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "MongoDB", "Better Auth", "Express", "Capacitor"],
+        metrics: [],
+        demo: "https://nayeri-club.vercel.app",
+        accent: "#8b5cf6",
+      },
       {
         slug: "kiana-khorsand",
         title: "Kiana Khorsand",

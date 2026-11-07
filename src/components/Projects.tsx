@@ -114,7 +114,7 @@ function ProjectCard({ project: p, index, ui }: { project: Project; index: numbe
                   </a>
                 </Button>
               )}
-              {p.client && !p.github && (
+              {!p.github && (
                 <span className="inline-flex max-w-full items-start gap-1.5 text-sm leading-6 text-muted-foreground">
                   <Lock className="mt-0.5 size-3.5 shrink-0" />
                   <span className="min-w-0">{ui.privateSource}</span>
