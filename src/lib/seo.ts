@@ -7,7 +7,7 @@ export const seo = {
   fa: {
     title: "محمدرضا رضائیان | مهندس فرانت‌اند",
     description:
-      "مهندس فرانت‌اند با ۳+ سال تجربه در React، Next.js و TypeScript. سازندهٔ محصولات Production-grade با تمرکز بر Performance، SEO و تجربهٔ کاربر فارسی.",
+      "مهندس فرانت‌اند با ۳+ سال تجربه در React، Next.js و TypeScript. سازنده‌ی محصولات Production-grade با تمرکز بر Performance، SEO و تجربه‌ی کاربر فارسی.",
   },
   en: {
     title: "Mohammadreza Rezaian | Front-End Engineer",
