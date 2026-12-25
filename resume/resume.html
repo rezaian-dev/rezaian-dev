@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="محمدرضا رضائیان" name="author"/>
+<meta content="رزومه‌ی محمدرضا رضائیان، مهندس فرانت‌اند React و Next.js" name="description"/>
+<title>محمدرضا رضائیان — رزومه</title>
+<style>
+  @font-face { font-family: Vazirmatn; src: url("../src/fonts/Vazirmatn.woff2") format("woff2"); font-weight: 100 900; font-style: normal; }
+  @font-face { font-family: Inter; src: url("../src/fonts/Inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Vazirmatn, Inter, sans-serif; color: #172033; background: #fff; direction: rtl; font-size: 8.5pt; line-height: 1.65; }
+  a { color: inherit; text-decoration: none; }
+  .latin { font-family: Inter, Vazirmatn, sans-serif; direction: ltr; unicode-bidi: isolate; }
+  .page { width: 210mm; height: 297mm; padding: 9mm 12mm 11mm; position: relative; overflow: hidden; page-break-after: always; background: #f5f7fb; }
+  .page:last-child { page-break-after: auto; }
+
+  /* Header */
+  .hero { height: 78mm; padding: 5mm; border-radius: 5mm; position: relative; overflow: hidden; color: #fff; background: #0b1024; box-shadow: 0 2mm 6mm rgba(15,23,42,.18); }
+  .hero-bg { position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; }
+  .hero-shade { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(90deg, rgba(7,12,28,.18) 0%, rgba(7,12,28,.52) 48%, rgba(7,12,28,.76) 100%); }
+  .hero-top { position: relative; z-index: 1; display: flex; direction: ltr; align-items: center; height: 31mm; }
+  .portrait { width: 28mm; height: 28mm; flex: none; border-radius: 50%; object-fit: cover; border: 1mm solid #a5b4fc; box-shadow: 0 0 0 1.2mm rgba(99,102,241,.28); }
+  .identity { flex: 1; direction: rtl; text-align: right; margin-left: 6mm; }
+  .eyebrow { font-family: Inter, sans-serif; direction: ltr; text-align: right; font-size: 6.2pt; font-weight: 700; letter-spacing: 1.5pt; color: #67e8f9; }
+  h1 { margin: 1mm 0 .8mm; font-size: 22pt; line-height: 1.25; font-weight: 800; letter-spacing: -.4pt; }
+  .role { font-size: 9pt; color: #e0e7ff; font-weight: 500; }
+  .role .latin { color: #67e8f9; font-weight: 700; }
+  .hero-tagline { margin-top: 1.2mm; color: #c7d2fe; font-size: 6.8pt; }
+  .contact-table { position: relative; z-index: 1; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 2mm 2mm; margin: 2mm -2mm 0; }
+  .contact-table td { width: 25%; padding: 0; vertical-align: top; }
+  .contact-chip { display: block; height: 9.5mm; padding: 1.2mm 1.5mm; border: .25mm solid rgba(255,255,255,.22); border-radius: 2.4mm; background: rgba(15,23,42,.48); color: #fff; white-space: nowrap; }
+  .contact-chip .contact-icon { display: inline-block; width: 6mm; height: 6mm; flex: none; border-radius: 1.8mm; text-align: center; line-height: 6mm; vertical-align: middle; margin-left: 1.4mm; }
+  .contact-chip .contact-icon img { width: 3.7mm; height: 3.7mm; vertical-align: middle; }
+  .contact-chip .contact-label { display: inline-block; vertical-align: middle; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; text-align: left; font-size: 5.25pt; font-weight: 500; }
+  .contact-chip .contact-label.rtl { font-family: Vazirmatn, sans-serif; direction: rtl; text-align: right; font-size: 6pt; }
+  .github-bg { background: #24292f; } .linkedin-bg { background: #0a66c2; } .telegram-bg { background: #26a5e4; }
+  .gmail-bg { background: #ea4335; } .maps-bg { background: #4285f4; } .portfolio-bg { background: #eef2ff; }
+  .phone-bg { background: #6366f1; }
+  .availability { background: rgba(16,185,129,.18); border-color: rgba(52,211,153,.42); }
+  .status-dot { display: inline-block; width: 2.2mm; height: 2.2mm; border-radius: 50%; background: #34d399; box-shadow: 0 0 0 .8mm rgba(52,211,153,.16); vertical-align: middle; margin-left: 1.5mm; }
+
+  /* Shared sections */
+  .section { margin-top: 4mm; }
+  .section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2.5mm; }
+  .section-title { display: flex; align-items: center; font-size: 11.5pt; font-weight: 800; color: #1e293b; }
+  .section-title::before { content: ""; width: 1.1mm; height: 5.5mm; margin-left: 2mm; border-radius: 2mm; background: linear-gradient(#6366f1, #22d3ee); }
+  .section-en { font-family: Inter, sans-serif; direction: ltr; font-size: 5.7pt; font-weight: 700; letter-spacing: 1.1pt; color: #94a3b8; }
+  .card { border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: #fff; }
+
+  /* Profile */
+  .profile-row { display: flex; align-items: stretch; }
+  .summary-card { width: 59%; padding: 3mm 3.5mm; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: linear-gradient(135deg,#fff,#eef2ff); }
+  .summary-card .mini-label { font-family: Inter, sans-serif; direction: ltr; text-align: right; font-size: 5.6pt; font-weight: 700; letter-spacing: 1pt; color: #6366f1; }
+  .summary-card p { margin: 1mm 0 0; color: #475569; font-size: 7.2pt; line-height: 1.8; }
+  .stats { width: 41%; display: flex; flex-wrap: wrap; justify-content: space-between; margin-right: 3mm; }
+  .stat { width: 48.5%; height: 11mm; margin-bottom: 2mm; padding: 1.2mm 1.5mm; border: .25mm solid #e2e8f0; border-radius: 2.6mm; background: #fff; text-align: center; }
+  .stat strong { display: block; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 13pt; line-height: 1.05; color: #4f46e5; }
+  .stat span { display: block; margin-top: .5mm; color: #64748b; font-size: 5.8pt; }
+
+  /* Skills */
+  .skill-grid { display: flex; justify-content: space-between; align-items: stretch; }
+  .skill-card { width: 32.2%; height: 32mm; padding: 2.7mm; display: flex; flex-direction: column; justify-content: center; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: #fff; }
+  .skill-card h3 { margin: 0 0 1.8mm; display: flex; align-items: center; justify-content: center; direction: ltr; text-align: center; font-family: Inter, Vazirmatn, sans-serif; font-size: 7.6pt; color: #334155; }
+  .skill-card h3 img { width: 3.5mm; height: 3.5mm; margin-right: 1.3mm; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.1mm; align-content: center; justify-content: center; direction: ltr; text-align: center; }
+  .chip { display: inline-flex; align-items: center; justify-content: center; min-height: 5.1mm; padding: .55mm 1.2mm; border: .22mm solid #e2e8f0; border-radius: 5mm; background: #f8fafc; color: #475569; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 5.35pt; line-height: 1.25; white-space: nowrap; }
+  .chip img { width: 2.7mm; height: 2.7mm; margin-right: .8mm; vertical-align: middle; }
+
+  /* Projects: tables keep every URI annotation in WeasyPrint. */
+  .project-grid { width: 100%; table-layout: fixed; border-collapse: collapse; }
+  .project-cell { width: 50%; padding: 0 1.5mm 3mm; vertical-align: top; }
+  .project-cell:first-child { padding-right: 0; } .project-cell:last-child { padding-left: 0; }
+  .project-card { height: 43mm; padding: 3mm 3.2mm 2.3mm; position: relative; overflow: hidden; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: #fff; }
+  .project-card::before { content: ""; position: absolute; top: 0; right: 0; left: 0; height: .9mm; background: var(--accent); }
+  .project-top { display: flex; direction: ltr; align-items: center; justify-content: space-between; height: 13mm; }
+  .project-logo { width: 11.5mm; height: 11.5mm; flex: none; object-fit: contain; border: .25mm solid #e2e8f0; border-radius: 2.5mm; background: #fff; }
+  .project-heading { flex: 1; direction: rtl; text-align: right; margin-left: 2.5mm; }
+  .project-name { font-size: 9.5pt; font-weight: 800; color: #1e293b; line-height: 1.3; }
+  .project-en { margin-top: .2mm; font-family: Inter, sans-serif; direction: ltr; text-align: right; font-size: 5.8pt; color: #94a3b8; }
+  .project-type { display: inline-block; margin-top: .8mm; padding: .35mm 1.2mm; border-radius: 4mm; background: #f1f5f9; color: #64748b; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 5pt; }
+  .project-desc { margin: 1.5mm 0 1.2mm; min-height: 10mm; color: #64748b; font-size: 6.6pt; line-height: 1.65; }
+  .project-card .chips { gap: .8mm; }
+  .project-card .chip { min-height: 4.6mm; padding: .4mm 1mm; font-size: 5pt; }
+  .project-card .chip img { width: 2.3mm; height: 2.3mm; margin-right: .6mm; }
+  .project-links { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: 1.5mm; border-top: .25mm solid #edf2f7; font-size: 5.8pt; }
+  .project-links td { padding: 1.2mm 0 0; vertical-align: middle; }
+  .project-links td:first-child { text-align: right; } .project-links td:last-child { text-align: left; }
+  .project-links a { display: block; color: #4f46e5; font-weight: 700; }
+  .project-links a::after { content: " ↗"; font-family: Inter, sans-serif; direction: ltr; }
+
+  /* Page two */
+  .page-two .section:first-child { margin-top: 0; }
+  .page-two-topline { height: .9mm; margin-bottom: 4mm; border-radius: 2mm; background: linear-gradient(90deg,#6366f1,#22d3ee,transparent); }
+  .book-grid { width: 100%; table-layout: fixed; border-collapse: collapse; }
+  .book-cell { width: 33.333%; padding: 0 1.5mm 3mm; vertical-align: top; }
+  .book-cell:first-child { padding-right: 0; } .book-cell:nth-child(3n) { padding-left: 0; }
+  .book-card { height: 37mm; padding: 2.4mm; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: #fff; }
+  .book-inner { width: 100%; height: 31mm; table-layout: fixed; border-collapse: collapse; }
+  .book-inner > tbody > tr { height: 31mm; }
+  .book-inner > tbody > tr > td { vertical-align: middle; }
+  .book-cover-cell { width: 19mm; text-align: center; }
+  .book-cover { width: 16mm; height: 23mm; object-fit: cover; border-radius: 1.4mm; border: .25mm solid #e2e8f0; }
+  .book-info { direction: rtl; text-align: right; padding-right: 2mm; }
+  .book-title { font-size: 6.8pt; font-weight: 800; color: #1e293b; line-height: 1.4; }
+  .book-chapters { margin-top: .5mm; color: #6366f1; font-size: 5.8pt; font-weight: 700; }
+  .book-links { margin-top: 1mm; font-size: 5.4pt; }
+  .book-links a { display: block; color: #4f46e5; font-weight: 700; line-height: 1.55; }
+  .book-links a::after { content: " ↗"; font-family: Inter, sans-serif; direction: ltr; }
+  .bottom-row { display: flex; justify-content: space-between; margin-top: 1mm; }
+  .bottom-card { width: 49.2%; min-height: 38mm; padding: 3mm 3.5mm; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: #fff; }
+  .bottom-card h3 { margin: 0 0 1.5mm; display: flex; align-items: center; font-size: 9.2pt; color: #1e293b; }
+  .bottom-card h3 img { width: 4mm; height: 4mm; margin-left: 1.4mm; }
+  .education-degree { color: #4f46e5; font-size: 8pt; font-weight: 800; }
+  .education-school { margin-top: .7mm; color: #64748b; font-size: 6.6pt; }
+  .language-row { display: flex; align-items: center; justify-content: space-between; margin-top: 1.5mm; }
+  .language-row + .language-row { margin-top: 2mm; }
+  .language-name { font-size: 6.8pt; font-weight: 700; }
+  .language-level { color: #64748b; font-size: 5.8pt; }
+  .language-track { height: 1.3mm; margin-top: .7mm; border-radius: 2mm; background: #e2e8f0; overflow: hidden; }
+  .language-fill { height: 100%; border-radius: 2mm; background: linear-gradient(90deg,#6366f1,#22d3ee); }
+  .principle { display: flex; align-items: flex-start; margin-top: 1.7mm; }
+  .principle:first-of-type { margin-top: 0; }
+  .principle-number { width: 5mm; height: 5mm; flex: none; margin-left: 1.6mm; border-radius: 50%; background: #eef2ff; color: #4f46e5; text-align: center; line-height: 5mm; font-family: Inter, sans-serif; font-size: 5.5pt; font-weight: 800; }
+  .principle-title { font-size: 6.6pt; font-weight: 800; color: #334155; }
+  .principle-text { color: #64748b; font-size: 5.8pt; line-height: 1.5; }
+  .highlight-grid { display: flex; justify-content: space-between; }
+  .highlight-card { width: 23.7%; min-height: 23mm; padding: 2.4mm 1.5mm; border: .25mm solid #e2e8f0; border-radius: 3.2mm; background: linear-gradient(135deg,#fff,#eef2ff); text-align: center; }
+  .highlight-card strong { display: block; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 15pt; line-height: 1.05; color: #4f46e5; }
+  .highlight-card span { display: block; margin-top: .8mm; color: #475569; font-size: 6pt; font-weight: 700; }
+  .highlight-card small { display: block; margin-top: .5mm; color: #94a3b8; font-size: 5.2pt; }
+
+  /* Footer intentionally contains only the page number. */
+  .footer { position: absolute; bottom: 5mm; left: 12mm; right: 12mm; text-align: center; }
+  .page-number { display: inline-block; direction: ltr; unicode-bidi: isolate; padding: .7mm 2.5mm; border: .25mm solid #e2e8f0; border-radius: 5mm; background: #fff; color: #64748b; font-size: 7pt; line-height: 1.3; }
+
+  /* Artistic revision: cover-led project cards and editorial handbook cards. */
+  .portrait { object-position: center 32%; }
+  .portfolio-bg img { width: 4.8mm; height: 4.8mm; border-radius: 1mm; }
+
+  .project-card { height: 43mm; padding: 0; border: .25mm solid #dbe4f0; border-radius: 3.6mm; background: #fff; box-shadow: 0 1.2mm 3mm rgba(30,41,59,.07); }
+  .project-card::before { height: .65mm; background: linear-gradient(90deg,var(--accent),transparent); z-index: 4; }
+  .project-inner { width: 100%; height: 43mm; table-layout: fixed; border-collapse: collapse; }
+  .project-inner > tbody > tr.project-visual-row { height: 13mm; }
+  .project-inner > tbody > tr.project-content-row { height: 30mm; }
+  .project-inner td { padding: 0; }
+  .project-visual-cell { position: relative; height: 13mm; overflow: hidden; background: #172033; }
+  .project-visual { position: relative; width: 100%; height: 13mm; overflow: hidden; background: #172033; }
+  .project-cover { position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 13mm; object-fit: cover; }
+  .project-visual-shade { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(90deg,rgba(7,12,28,.82) 0%,rgba(7,12,28,.38) 52%,rgba(7,12,28,.68) 100%); }
+  .project-visual-content { position: relative; z-index: 2; display: flex; direction: rtl; align-items: center; height: 13mm; padding: 1.8mm 3mm; }
+  .project-visual-content .project-logo { width: 9mm; height: 9mm; flex: none; margin-left: 2mm; border: .25mm solid rgba(255,255,255,.55); border-radius: 2.2mm; background: #fff; box-shadow: 0 .6mm 2mm rgba(0,0,0,.2); }
+  .project-visual-content .project-heading { flex: 1; direction: rtl; text-align: right; margin: 0; }
+  .project-visual-content .project-name { color: #fff; font-size: 9pt; line-height: 1.15; }
+  .project-visual-content .project-en { margin-top: .2mm; color: #dbeafe; font-size: 5.4pt; }
+  .project-visual-content .project-type { margin-top: .5mm; padding: .25mm 1mm; color: #fff; background: rgba(255,255,255,.18); font-size: 4.7pt; }
+  .project-index { position: absolute; z-index: 2; bottom: 1.2mm; left: 3mm; direction: ltr; color: rgba(255,255,255,.78); font-family: Inter, sans-serif; font-size: 4.3pt; font-weight: 700; letter-spacing: .8pt; }
+  .project-content-cell { padding: 2mm 3mm 1.8mm; vertical-align: middle; background: linear-gradient(135deg,#fff,#f8fafc); }
+  .project-desc { height: 7mm; min-height: 0; margin: 0 0 1mm; color: #475569; font-size: 6.35pt; line-height: 1.5; }
+  .project-card .chips { direction: rtl; justify-content: flex-start; gap: .65mm; }
+  .project-card .chip { min-height: 4.2mm; padding: .25mm .8mm; font-size: 4.7pt; }
+  .project-card .chip img { width: 2mm; height: 2mm; margin-right: .5mm; }
+  .project-links { margin-top: .8mm; font-size: 5.35pt; }
+  .project-links td { padding-top: .8mm; }
+  .project-links a { color: var(--accent); }
+  .project-links .online-only { text-align: right !important; }
+  .project-links .online-only a { display: inline-block; }
+
+  .book-card { height: 42mm; padding: 0; position: relative; overflow: hidden; border: .25mm solid rgba(148,163,184,.35); border-radius: 3.4mm; background: linear-gradient(135deg,var(--book-dark,#111a38),#1e1b4b); box-shadow: 0 1.2mm 3mm rgba(15,23,42,.12); }
+  .book-card::before { content: ""; position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: 1mm; background: var(--book-accent,#67e8f9); }
+  .book-card::after { content: ""; position: absolute; z-index: 0; width: 30mm; height: 30mm; left: -15mm; top: -16mm; border-radius: 50%; background: rgba(103,232,249,.13); }
+  .book-inner { position: relative; z-index: 1; width: 100%; height: 42mm; table-layout: fixed; border-collapse: collapse; }
+  .book-inner > tbody > tr { height: 42mm; }
+  .book-inner > tbody > tr > td { vertical-align: middle; }
+  .book-cover-cell { width: 22mm; text-align: center; }
+  .book-cover { width: 17mm; height: 27mm; object-fit: cover; border: .3mm solid rgba(255,255,255,.42); border-radius: 1.5mm; box-shadow: 0 1mm 2.5mm rgba(0,0,0,.32); }
+  .book-info { direction: rtl; text-align: right; padding: 2mm 2mm 2mm 0; }
+  .book-title { color: #fff; font-size: 6.9pt; line-height: 1.35; }
+  .book-chapters { margin-top: .5mm; color: var(--book-accent,#67e8f9); font-size: 5.6pt; font-weight: 700; }
+  .book-desc { min-height: 8mm; margin-top: .7mm; color: #cbd5e1; font-size: 5.8pt; line-height: 1.45; }
+  .book-links { margin-top: .8mm; font-size: 5.4pt; }
+  .book-links a { color: #a5f3fc; line-height: 1.5; }
+
+  .featured-book-cell { width: 100% !important; padding: 0 0 3mm !important; }
+  .book-card.featured { height: 30mm; background: linear-gradient(110deg,#0f172a 0%,#164e63 58%,#4f46e5 100%); }
+  .book-card.featured .book-inner { height: 30mm; }
+  .book-card.featured .book-inner > tbody > tr { height: 30mm; }
+  .book-card.featured .book-cover-cell { width: 25mm; }
+  .book-card.featured .book-cover { width: 18mm; height: 24mm; }
+  .book-card.featured .book-info { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+  .book-card.featured .book-title { font-size: 7.2pt; }
+  .book-card.featured .book-desc { min-height: 0; height: 5mm; font-size: 5.8pt; }
+  .book-card.featured .book-links a { display: inline-block; margin-left: 2mm; }
+
+  /* Box refinement: less horizontal stretch, more intentional whitespace. */
+  .stats { align-content: flex-start; }
+  .stat { position: relative; height: 13mm; padding: 1.2mm 1.4mm; display: flex; flex-direction: column; justify-content: center; overflow: hidden; border: .25mm solid #dbe4f0; border-radius: 3mm; background: linear-gradient(135deg,#fff,#eef2ff); box-shadow: 0 .6mm 1.8mm rgba(30,41,59,.06); }
+  .stat::before { content: ""; position: absolute; top: 0; right: 0; left: 0; height: .45mm; background: linear-gradient(90deg,#6366f1,#22d3ee); opacity: .72; }
+  .stat strong { font-size: 12.5pt; line-height: 1; }
+  .stat span { margin-top: .7mm; font-size: 5.7pt; }
+
+  .project-card { height: 50mm; border-radius: 3.8mm; }
+  .project-inner { height: 50mm; }
+  .project-inner > tbody > tr.project-visual-row { height: 16mm; }
+  .project-inner > tbody > tr.project-content-row { height: 34mm; }
+  .project-visual-cell, .project-visual { height: 16mm; }
+  .project-cover { height: 16mm; }
+  .project-visual-content { height: 16mm; padding: 2mm 3mm; }
+  .project-visual-content .project-logo { width: 10mm; height: 10mm; }
+  .project-visual-content .project-name { font-size: 10pt; }
+  .project-visual-content .project-en { font-size: 5.8pt; }
+  .project-visual-content .project-type { font-size: 5pt; }
+  .project-content-cell { padding: 2.4mm 3.2mm 2.2mm; }
+  .project-desc { height: 8mm; font-size: 6.7pt; line-height: 1.55; }
+  .project-card .chip { min-height: 4.6mm; font-size: 4.9pt; }
+  .project-links { font-size: 5.6pt; }
+
+  /* Final project-card spacing: content above, actions anchored below. */
+  .project-content-cell { vertical-align: top; }
+  .project-content { position: relative; width: 100%; height: 29mm; }
+  .project-content .project-desc { margin-top: 0; }
+  .project-content .project-links { position: absolute; bottom: 0; left: 0; right: 0; width: 100%; margin-top: 0; }
+  .stat span { font-size: 5.9pt; }
+
+  /* Balanced cover/content proportions for the taller project cards. */
+  .project-inner > tbody > tr.project-visual-row { height: 21mm; }
+  .project-inner > tbody > tr.project-content-row { height: 29mm; }
+  .project-visual-cell, .project-visual { height: 21mm; }
+  .project-cover { height: 21mm; }
+  .project-visual-content { height: 21mm; padding: 2.2mm 3mm; }
+  .project-content { height: 24mm; }
+  .project-content .project-desc { height: 7mm; font-size: 6.6pt; }
+
+  /* Final polish for stat tiles and cover legibility. */
+  .summary-card { width: 62%; }
+  .stats { width: 36%; margin-right: 2mm; }
+  .stat { height: 16mm; padding: 1.4mm 1.4mm; }
+  .stat strong { font-size: 13pt; }
+  .stat span { font-size: 6pt; }
+  .section { margin-top: 2.5mm; }
+  .section-head { margin-bottom: 2mm; }
+  .project-cell { padding-bottom: 2.5mm; }
+  .project-visual-shade { background: linear-gradient(90deg,rgba(7,12,28,.90) 0%,rgba(7,12,28,.64) 52%,rgba(7,12,28,.84) 100%); }
+  .project-visual-content .project-heading { text-shadow: 0 .3mm 1mm rgba(0,0,0,.35); }
+
+  /* Compact, cover-led project composition. */
+  .project-inner > tbody > tr.project-visual-row { height: 25mm; }
+  .project-inner > tbody > tr.project-content-row { height: 25mm; }
+  .project-visual-cell, .project-visual { height: 25mm; }
+  .project-cover { height: 25mm; }
+  .project-visual-content { height: 25mm; padding: 2.5mm 3mm; }
+  .project-visual-content .project-logo { width: 11mm; height: 11mm; }
+  .project-visual-content .project-name { font-size: 10.5pt; }
+  .project-content-cell { padding: 2mm 3.2mm 1.8mm; vertical-align: top; }
+  .project-content { height: 21mm; }
+  .project-content .project-links { position: static; margin-top: 1mm; }
+</style>
+</head>
+<body>
+<section class="page page-one">
+<header class="hero">
+<img alt="" class="hero-bg" src="assets/header-3d-background.png"/>
+<div class="hero-shade"></div>
+<div class="hero-top">
+<img alt="محمدرضا رضائیان" class="portrait" src="assets/avatar-wide.jpg"/>
+<div class="identity">
+<div class="eyebrow">FRONT-END ENGINEER</div>
+<h1>محمدرضا رضائیان</h1>
+<div class="role"><span class="latin">React &amp; Next.js</span> <span>·</span> مهندس فرانت‌اند</div>
+<div class="hero-tagline">محصول‌های سریع، تمیز و قابل نگهداری؛ از ایده تا دیپلوی.</div>
+</div>
+</div>
+<table aria-label="اطلاعات تماس" class="contact-table">
+<tr>
+<td><a class="contact-chip" href="https://github.com/rezaian-dev"><span class="contact-icon github-bg"><img alt="" src="assets/github.svg"/></span><span class="contact-label">github.com/rezaian-dev</span></a></td>
+<td><a class="contact-chip" href="https://rezaian-dev.vercel.app/fa"><span class="contact-icon portfolio-bg"><img alt="نشان اختصاصی پرتفولیو MR" src="assets/portfolio-mr.png"/></span><span class="contact-label">rezaian-dev.vercel.app</span></a></td>
+<td><a class="contact-chip" href="tel:+989018106646"><span class="contact-icon phone-bg"><img alt="" src="assets/phone.svg"/></span><span class="contact-label">+98 901 810 6646</span></a></td>
+<td><a class="contact-chip" href="mailto:mrezaian.dev@gmail.com"><span class="contact-icon gmail-bg"><img alt="" src="assets/gmail.svg"/></span><span class="contact-label">mrezaian.dev@gmail.com</span></a></td>
+</tr>
+<tr>
+<td><a class="contact-chip" href="https://www.google.com/maps/search/?api=1&amp;query=Karaj%2C%20Iran"><span class="contact-icon maps-bg"><img alt="" src="assets/googlemaps.svg"/></span><span class="contact-label rtl">کرج، ایران</span></a></td>
+<td><a class="contact-chip" href="https://t.me/rezaian_dev"><span class="contact-icon telegram-bg"><img alt="" src="assets/telegram.svg"/></span><span class="contact-label">t.me/rezaian_dev</span></a></td>
+<td><a class="contact-chip" href="https://www.linkedin.com/in/mr-rezaian"><span class="contact-icon linkedin-bg"><img alt="" src="assets/linkedin.svg"/></span><span class="contact-label">linkedin.com/in/mr-rezaian</span></a></td>
+<td><a class="contact-chip availability" href="mailto:mrezaian.dev@gmail.com"><span class="status-dot"></span><span class="contact-label rtl">آماده‌ی همکاری · ریموت یا حضوری</span></a></td>
+</tr>
+</table>
+</header>
+<section class="section">
+<div class="profile-row">
+<div class="summary-card"><div class="mini-label">PROFILE</div><p>با بیش از ۳ سال تجربه، محصول‌های واقعی با React، Next.js و TypeScript می‌سازم؛ از ایده تا دیپلوی و تست. تمرکز من روی کد تمیز، Performance، دسترس‌پذیری و تجربه‌ی کامل فارسی/RTL است.</p></div>
+<div class="stats">
+<div class="stat"><strong>۳+</strong><span>سال تجربه</span></div><div class="stat"><strong>۶</strong><span>پروژه با نسخه‌ی زنده</span></div>
+<div class="stat"><strong>۷</strong><span>راهنمای فنی فارسی</span></div><div class="stat"><strong>۱۰۰</strong><span>امتیاز SEO</span></div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div class="section-title">مهارت‌های کلیدی</div><div class="section-en">CORE STACK</div></div>
+<div class="skill-grid">
+<div class="skill-card"><h3><img alt="" src="assets/tech/code.svg"/>Frontend</h3><div class="chips">
+<span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/javascript.svg"/>JavaScript</span><span class="chip"><img alt="" src="assets/tech/tailwindcss.svg"/>Tailwind CSS</span><span class="chip"><img alt="" src="assets/tech/shadcnui.svg"/>shadcn/ui</span><span class="chip"><img alt="" src="assets/tech/mui.svg"/>MUI</span><span class="chip"><img alt="" src="assets/tech/rtl.svg"/>RTL</span>
+</div></div>
+<div class="skill-card"><h3><img alt="" src="assets/tech/api.svg"/>State &amp; Data</h3><div class="chips">
+<span class="chip"><img alt="" src="assets/tech/swr.svg"/>SWR</span><span class="chip"><img alt="" src="assets/tech/reacthookform.svg"/>React Hook Form</span><span class="chip"><img alt="" src="assets/tech/zod.svg"/>Zod</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/redis.svg"/>Redis</span>
+</div></div>
+<div class="skill-card"><h3><img alt="" src="assets/tech/git.svg"/>Backend &amp; Quality</h3><div class="chips">
+<span class="chip"><img alt="" src="assets/tech/api.svg"/>API Routes</span><span class="chip"><img alt="" src="assets/tech/express.svg"/>Express</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/capacitor.svg"/>Capacitor</span><span class="chip"><img alt="" src="assets/tech/vite.svg"/>Vite</span><span class="chip"><img alt="" src="assets/tech/playwright.svg"/>Playwright</span><span class="chip"><img alt="" src="assets/tech/git.svg"/>Git</span>
+</div></div>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div class="section-title">پروژه‌های منتخب</div><div class="section-en">SELECTED WORK</div></div>
+<table aria-label="پروژه‌های منتخب" class="project-grid"><tr>
+<td class="project-cell"><article class="project-card" style="--accent:#8b5cf6">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/nayeri-club.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی نایری کلاب" class="project-logo" src="assets/project-logos/nayeri.png"/><div class="project-heading"><div class="project-name">نایری کلاب</div><div class="project-en">Nayeri Club</div><span class="project-type">Full-Stack · E-commerce</span></div></div>
+<span class="project-index">01 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">ویترین ساعت لوکس با عضویت، سفارش، گارانتی و اپ اندروید.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/capacitor.svg"/>Capacitor</span></div>
+<table class="project-links"><tr><td class="online-only" colspan="2"><a href="https://nayeri-club.vercel.app">نسخه‌ی آنلاین</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+<td class="project-cell"><article class="project-card" style="--accent:#3b82f6">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/doctor-booking.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی دکتر رزرو" class="project-logo" src="assets/project-logos/doctor.png"/><div class="project-heading"><div class="project-name">دکتر رزرو</div><div class="project-en">Doctor Booking</div><span class="project-type">Production · Healthcare</span></div></div>
+<span class="project-index">02 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">نوبت‌دهی پزشکی با تقویم جلالی، OTP، پنل مدیریت و تست Playwright.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/redis.svg"/>Redis</span><span class="chip"><img alt="" src="assets/tech/playwright.svg"/>Playwright</span></div>
+<table class="project-links"><tr><td><a href="https://doctor-booking-dusky-nine.vercel.app">نسخه‌ی زنده</a></td><td><a href="https://github.com/rezaian-dev/doctor-booking">سورس</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+</tr><tr>
+<td class="project-cell"><article class="project-card" style="--accent:#0d9488">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/kiana-khorsand.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی کیانا خرسند" class="project-logo" src="assets/project-logos/kiana.png"/><div class="project-heading"><div class="project-name">کیانا خرسند</div><div class="project-en">Kiana Khorsand</div><span class="project-type">Healthcare · PWA</span></div></div>
+<span class="project-index">03 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">روان‌درمانی با رزرو جلالی، داشبورد کاربر/مدیر و PWA آفلاین.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/pwa.svg"/>PWA</span></div>
+<table class="project-links"><tr><td><a href="https://kiana-khorsand.vercel.app">نسخه‌ی زنده</a></td><td><a href="https://github.com/rezaian-dev/kiana-khorsand">سورس</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+<td class="project-cell"><article class="project-card" style="--accent:#a855f7">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/malli-kids.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی ملی‌کیدز" class="project-logo" src="assets/project-logos/malli.png"/><div class="project-heading"><div class="project-name">ملی‌کیدز</div><div class="project-en">Malli Kids</div><span class="project-type">E-commerce · RTL</span></div></div>
+<span class="project-index">04 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">فروشگاه پوشاک کودک با حساب کاربری، سبد خرید و پنل مدیریت.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span></div>
+<table class="project-links"><tr><td class="online-only" colspan="2"><a href="https://mallikids.ir">نسخه‌ی آنلاین</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+</tr></table>
+</section>
+<footer class="footer"><span class="page-number" dir="ltr">۱ / ۲</span></footer>
+</section>
+<section class="page page-two">
+<div class="page-two-topline"></div>
+<section class="section">
+<div class="section-head"><div class="section-title">پروژه‌های بیشتر</div><div class="section-en">MORE WORK</div></div>
+<table aria-label="پروژه‌های بیشتر" class="project-grid"><tr>
+<td class="project-cell"><article class="project-card" style="--accent:#f97316">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/saghfinoo.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی سقفینو" class="project-logo" src="assets/project-logos/saghfinoo.png"/><div class="project-heading"><div class="project-name">سقفینو</div><div class="project-en">Saghfinoo</div><span class="project-type">Front-End · Real Estate</span></div></div>
+<span class="project-index">05 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">املاک RTL با جست‌وجوی پیشرفته، آگهی چندمرحله‌ای و نقشه‌ی تعاملی.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 18</span><span class="chip"><img alt="" src="assets/tech/vite.svg"/>Vite</span><span class="chip"><img alt="" src="assets/tech/mui.svg"/>MUI</span><span class="chip"><img alt="" src="assets/tech/leaflet.svg"/>Leaflet</span></div>
+<table class="project-links"><tr><td><a href="https://saghfinoo.netlify.app">نسخه‌ی زنده</a></td><td><a href="https://github.com/rezaian-dev/saghfinoo">سورس</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+<td class="project-cell"><article class="project-card" style="--accent:#0ea5e9">
+<table class="project-inner">
+<tr class="project-visual-row"><td class="project-visual-cell"><div class="project-visual">
+<img alt="" class="project-cover" src="../public/images/projects/shopping-cart.jpg"/>
+<span class="project-visual-shade"></span>
+<div class="project-visual-content"><img alt="لوگوی ShoppingCart" class="project-logo" src="assets/project-logos/shoppingcart.png"/><div class="project-heading"><div class="project-name">ShoppingCart</div><div class="project-en">TypeScript · Open Source</div><span class="project-type">Open Source</span></div></div>
+<span class="project-index">06 / SELECTED</span>
+</div></td></tr>
+<tr class="project-content-row"><td class="project-content-cell"><div class="project-content">
+<p class="project-desc">سبد خرید ماژولار با TypeScript strict و محاسبه‌ی لحظه‌ای جمع.</p>
+<div class="chips"><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/webpack.svg"/>Webpack</span><span class="chip"><img alt="" src="assets/tech/bootstrap.svg"/>Bootstrap 5</span></div>
+<table class="project-links"><tr><td><a href="https://rezaian-dev.github.io/shopping-cart-ts">نسخه‌ی زنده</a></td><td><a href="https://github.com/rezaian-dev/shopping-cart-ts">سورس</a></td></tr></table>
+</div></td></tr>
+</table>
+</article></td>
+</tr></table>
+</section>
+<section class="section">
+<div class="section-head"><div class="section-title">تألیف و منابع فنی</div><div class="section-en">PERSIAN HANDBOOKS</div></div>
+<table aria-label="کتاب‌های فنی" class="book-grid">
+<tr>
+<td class="book-cell"><article class="book-card" style="--book-accent:#c4b5fd;--book-dark:#111827"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد TypeScript — مرجع پروژه‌محور" class="book-cover" src="../public/images/projects/ts-guide.jpg"/></td><td class="book-info"><div class="book-title">TypeScript — مرجع پروژه‌محور</div><div class="book-chapters">۴۰ فصل</div><div class="book-desc">از مدل ذهنی تایپ تا معماری Production؛ ۲۲۰ صفحه و پروژه‌های عملی.</div><div class="book-links"><a href="https://rezaian-dev.github.io/typescript-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/typescript-persian-guide">سورس</a></div></td></tr></table></article></td>
+<td class="book-cell"><article class="book-card" style="--book-accent:#fde68a;--book-dark:#1c1917"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد JavaScript ES2025" class="book-cover" src="../public/images/projects/js-guide.jpg"/></td><td class="book-info"><div class="book-title">JavaScript ES2025</div><div class="book-chapters">۳۸ فصل</div><div class="book-desc">از اسکوپ و closure تا event loop، امنیت و معماری Production.</div><div class="book-links"><a href="https://rezaian-dev.github.io/javascript-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/javascript-persian-guide">سورس</a></div></td></tr></table></article></td>
+<td class="book-cell"><article class="book-card" style="--book-accent:#67e8f9;--book-dark:#082f49"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد React 19.2 — راهنمای جامع" class="book-cover" src="../public/images/projects/react-guide.jpg"/></td><td class="book-info"><div class="book-title">React 19.2 — راهنمای جامع</div><div class="book-chapters">۳۷ فصل</div><div class="book-desc">از کامپوننت و هوک تا Suspense، Compiler و معماری UI.</div><div class="book-links"><a href="https://rezaian-dev.github.io/react-19-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/react-19-persian-guide">سورس</a></div></td></tr></table></article></td>
+</tr><tr>
+<td class="book-cell"><article class="book-card" style="--book-accent:#93c5fd;--book-dark:#0f172a"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد Next.js 16 — راهنمای جامع" class="book-cover" src="../public/images/projects/next-guide.jpg"/></td><td class="book-info"><div class="book-title">Next.js 16 — راهنمای جامع</div><div class="book-chapters">۳۷ فصل</div><div class="book-desc">App Router، Server Components، کش، تست، SEO و دیپلوی.</div><div class="book-links"><a href="https://rezaian-dev.github.io/nextjs-16-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/nextjs-16-persian-guide">سورس</a></div></td></tr></table></article></td>
+<td class="book-cell"><article class="book-card" style="--book-accent:#fdba74;--book-dark:#292524"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد Git &amp; GitHub 2026" class="book-cover" src="../public/images/projects/git-guide.jpg"/></td><td class="book-info"><div class="book-title">Git &amp; GitHub 2026</div><div class="book-chapters">۳۶ فصل</div><div class="book-desc">از commit DAG تا pull request، Actions و Copilot.</div><div class="book-links"><a href="https://rezaian-dev.github.io/git-github-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/git-github-persian-guide">سورس</a></div></td></tr></table></article></td>
+<td class="book-cell"><article class="book-card" style="--book-accent:#c4b5fd;--book-dark:#1e1b4b"><table class="book-inner"><tr><td class="book-cover-cell"><img alt="جلد n8n — اتوماسیون قابل‌اعتماد" class="book-cover" src="../public/images/projects/n8n-guide.jpg"/></td><td class="book-info"><div class="book-title">n8n — اتوماسیون قابل‌اعتماد</div><div class="book-chapters">۲۶ فصل</div><div class="book-desc">workflowهای قابل‌اعتماد، API، deployment امن و کنترل AI.</div><div class="book-links"><a href="https://rezaian-dev.github.io/n8n-persian-guide/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/n8n-persian-guide">سورس</a></div></td></tr></table></article></td>
+</tr>
+<tr><td class="book-cell featured-book-cell" colspan="3"><article class="book-card featured" style="--book-accent:#67e8f9;--book-dark:#0f172a">
+<table class="book-inner"><tr>
+<td class="book-cover-cell"><img alt="جلد Dev Bridge" class="book-cover" src="assets/dev-bridge-cover.jpg"/></td>
+<td class="book-info"><div class="book-title">Dev Bridge — از کد تا قرارداد</div><div class="book-chapters">۳۰ فصل · ۵۵ صفحه</div><div class="book-desc">از مشتری‌یابی و قیمت‌گذاری تا قرارداد، مذاکره و تحویل حرفه‌ای.</div><div class="book-links"><a href="https://rezaian-dev.github.io/dev-bridge/">مطالعه‌ی آنلاین</a><a href="https://github.com/rezaian-dev/dev-bridge">سورس</a></div></td>
+</tr></table>
+</article></td></tr></table>
+</section>
+<div class="bottom-row">
+<section class="bottom-card"><h3><img alt="" src="assets/tech/education.svg"/>تحصیلات و زبان‌ها</h3><div class="education-degree">کارشناسی</div><div class="education-school">دانشکده‌ی فنی و حرفه‌ای شهید شمسی‌پور</div>
+<div class="language-row"><div style="flex:1"><div class="language-name">فارسی</div><div class="language-track"><div class="language-fill" style="width:100%"></div></div></div><div class="language-level">زبان مادری</div></div>
+<div class="language-row"><div style="flex:1"><div class="language-name latin">English</div><div class="language-track"><div class="language-fill" style="width:65%"></div></div></div><div class="language-level">متوسط · B1</div></div>
+</section>
+<section class="bottom-card"><h3><img alt="" src="assets/tech/code.svg"/>نحوه‌ی کار من</h3>
+<div class="principle"><div class="principle-number">1</div><div><div class="principle-title">علت را پیدا کن، بعد اصلاح کن</div><div class="principle-text">قبل از وصله، ریشه‌ی مشکل را دنبال می‌کنم.</div></div></div>
+<div class="principle"><div class="principle-number">2</div><div><div class="principle-title">کیفیت را با عدد بسنج</div><div class="principle-text">Lighthouse، تست و دسترس‌پذیری؛ نه فقط حس خوب.</div></div></div>
+<div class="principle"><div class="principle-number">3</div><div><div class="principle-title">وب فارسی را جدی بگیر</div><div class="principle-text">RTL، تقویم جلالی و زمان تهران بخشی از محصول‌اند.</div></div></div>
+</section>
+</div>
+<section class="section">
+<div class="section-head"><div class="section-title">برجسته‌های فنی</div><div class="section-en">IMPACT &amp; QUALITY</div></div>
+<div class="highlight-grid"><div class="highlight-card"><strong>100</strong><span>امتیاز SEO</span><small>دکتر رزرو · Lighthouse</small></div><div class="highlight-card"><strong>26</strong><span>API Route</span><small>دکتر رزرو</small></div><div class="highlight-card"><strong>17</strong><span>فایل تست</span><small>Playwright</small></div><div class="highlight-card"><strong>17</strong><span>هوک سفارشی</span><small>سقفینو</small></div></div>
+</section>
+<footer class="footer"><span class="page-number" dir="ltr">۲ / ۲</span></footer>
+</section>
+</body>
+</html>
