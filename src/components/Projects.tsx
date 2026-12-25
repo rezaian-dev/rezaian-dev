@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, Briefcase, Globe, Lock } from "lucide-react";
+import { ArrowUpRight, Briefcase, Globe } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Github } from "@/components/shared/BrandIcons";
@@ -113,12 +113,6 @@ function ProjectCard({ project: p, index, ui }: { project: Project; index: numbe
                     <ArrowUpRight data-icon="inline-end" className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
                   </a>
                 </Button>
-              )}
-              {!p.github && (
-                <span className="inline-flex max-w-full items-start gap-1.5 text-sm leading-6 text-muted-foreground">
-                  <Lock className="mt-0.5 size-3.5 shrink-0" />
-                  <span className="min-w-0">{ui.privateSource}</span>
-                </span>
               )}
             </div>
           </div>

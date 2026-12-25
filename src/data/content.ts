@@ -35,7 +35,7 @@ export type Project = {
 
 export type Book = {
   /** 🌫️ Key into blurData placeholders */
-  blur: "n8n-guide" | "js-guide" | "react-guide" | "next-guide" | "git-guide" | "ts-guide";
+  blur: "n8n-guide" | "js-guide" | "react-guide" | "next-guide" | "git-guide" | "ts-guide" | "dev-bridge";
   title: string;
   subtitle: string;
   chapters: string;
@@ -55,7 +55,6 @@ const fa = {
     liveWebsite: "مشاهده‌ی سایت",
     readOnline: "مطالعه‌ی آنلاین",
     clientProject: "پروژه‌ی کارفرما",
-    privateSource: "سورس‌کد این پروژه خصوصی است.",
     sendEmail: "ارسال ایمیل",
     theme: "تغییر تم",
     language: "English",
@@ -96,7 +95,7 @@ const fa = {
       { value: "۳+", label: "سال تجربه" },
       { value: "۶", label: "پروژه با نسخه‌ی زنده" },
       { value: "۱۰۰", label: "امتیاز SEO" },
-      { value: "۵", label: "کتاب فنی فارسی" },
+      { value: "۷", label: "کتاب فنی فارسی" },
     ],
   },
   about: {
@@ -231,7 +230,7 @@ const fa = {
   books: {
     eyebrow: "OPEN SOURCE · PERSIAN HANDBOOKS",
     title: "کتاب‌هایی که کاش زودتر داشتم",
-    description: "شش راهنمای فارسی که نوشتم چون خودم دلم می‌خواست همچین منابعی وجود داشته باشه: پروژه‌محور، با تمرکز روی مدل ذهنی و «چرا»ها، نه فقط «چطور»ها. با دسترسی آنلاین و مخزن عمومی.",
+    description: "هفت راهنمای فارسی که نوشتم چون خودم دلم می‌خواست همچین منابعی وجود داشته باشه: پروژه‌محور، با تمرکز روی مدل ذهنی و «چرا»ها، نه فقط «چطور»ها. با دسترسی آنلاین و مخزن عمومی.",
     items: [
       {
         title: "مرجع پروژه‌محور n8n — اتوماسیون قابل‌اعتماد",
@@ -292,6 +291,16 @@ const fa = {
         read: "https://rezaian-dev.github.io/git-github-persian-guide/",
         github: "https://github.com/rezaian-dev/git-github-persian-guide",
         accent: "#f97316",
+      },
+      {
+        title: "Dev Bridge — از کد تا قرارداد و درآمد پایدار",
+        subtitle: "۳۰ فصل و ۵۵ صفحه: مشتری‌یابی، قیمت‌گذاری، قرارداد و تحویل حرفه‌ای",
+        chapters: "۳۰ فصل",
+        blur: "dev-bridge",
+        image: "/images/projects/dev-bridge-cover.jpg",
+        read: "https://rezaian-dev.github.io/dev-bridge/",
+        github: "https://github.com/rezaian-dev/dev-bridge",
+        accent: "#67e8f9",
       },
     ] as Book[],
   },
@@ -418,7 +427,7 @@ const fa = {
     lead: "از نظر شخصی خودم را بیشتر نزدیک به INTJ می‌بینم؛ نه به‌عنوان یک برچسب قطعی، بلکه چون بعضی از الگوهای فکری و کاری این تیپ به سبک کار کردنم نزدیک‌اند.",
     traits: [
       "قبل از تغییر، ترجیح می‌دم سیستم را بخوانم.",
-      "کار عمیق را دوست دارم — شش handbook فارسی از همین‌جا آمده.",
+      "کار عمیق را دوست دارم — هفت handbook فارسی از همین‌جا آمده.",
       "معمولاً اول خودم تا ریشه می‌روم.",
       "به پیامد معماری فکر می‌کنم: قفل موجودی، استیت SSR-aware، timezone.",
       "کیفیت بلندمدت را به میان‌بر ترجیح می‌دم.",
@@ -461,7 +470,6 @@ const en: Content = {
     liveWebsite: "Live Website",
     readOnline: "Read Online",
     clientProject: "Client Work",
-    privateSource: "The source code for this project is private.",
     sendEmail: "Send Email",
     theme: "Toggle theme",
     language: "فارسی",
@@ -502,7 +510,7 @@ const en: Content = {
       { value: "3+", label: "Years Experience" },
       { value: "6", label: "Projects with Live Sites" },
       { value: "100", label: "SEO Score" },
-      { value: "5", label: "Persian Tech Books" },
+      { value: "7", label: "Persian Tech Books" },
     ],
   },
   about: {
@@ -637,7 +645,7 @@ const en: Content = {
   books: {
     eyebrow: "OPEN SOURCE · PERSIAN HANDBOOKS",
     title: "The handbooks I wish I'd had earlier",
-    description: "Six Persian guides I wrote because I wished they existed: project-based, focused on mental models and the \"why\", not just the \"how\". Available online, with public repositories.",
+    description: "Seven Persian guides I wrote because I wished they existed: project-based, focused on mental models and the \"why\", not just the \"how\". Available online, with public repositories.",
     items: [
       {
         title: "n8n — Reliable Automation, in Persian",
@@ -698,6 +706,16 @@ const en: Content = {
         read: "https://rezaian-dev.github.io/git-github-persian-guide/",
         github: "https://github.com/rezaian-dev/git-github-persian-guide",
         accent: "#f97316",
+      },
+      {
+        title: "Dev Bridge — From Code to Contract",
+        subtitle: "30 chapters and 55 pages: finding clients, pricing, contracts and professional delivery",
+        chapters: "30 chapters",
+        blur: "dev-bridge",
+        image: "/images/projects/dev-bridge-cover.jpg",
+        read: "https://rezaian-dev.github.io/dev-bridge/",
+        github: "https://github.com/rezaian-dev/dev-bridge",
+        accent: "#67e8f9",
       },
     ],
   },
@@ -817,7 +835,7 @@ const en: Content = {
     lead: "Personally I see myself as closer to INTJ — not as a hard label, but because some of that type's thinking and working patterns sit close to how I actually work.",
     traits: [
       "I like to understand the system before I change it.",
-      "Deep work is where I'm happiest — the six Persian handbooks came from that.",
+      "Deep work is where I'm happiest — the seven Persian handbooks came from that.",
       "I usually try to get to the root on my own first.",
       "I think about architectural consequences: stock locks, SSR-aware state, timezones.",
       "I prefer long-term quality over a shortcut I'll pay for later.",

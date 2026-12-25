@@ -36,7 +36,7 @@ fast, accessible, and built to be maintained by someone other than me.
 
 ## 🧭 A little about me
 
-Three-ish years ago I wrote my first React component. Since then I've shipped a full-stack medical booking platform, a real-estate app with an interactive map, an e-commerce store for a client, and six Persian handbooks that a lot of developers now learn from.
+Three-ish years ago I wrote my first React component. Since then I've shipped a full-stack medical booking platform, a real-estate app with an interactive map, an e-commerce store for a client, and seven Persian handbooks that a lot of developers now learn from.
 
 What gets me out of bed isn't a shiny new framework — it's the moment an interface *just works*: the Jalali calendar that never drifts by a day, the RTL layout that sits right on every screen, the page that's loaded before the user blinks.
 
@@ -57,11 +57,11 @@ The full stories, screenshots and numbers live on the portfolio — here's the s
 
 | Project | Focus | Live website | Source |
 |:--|:--|:--|:--|
-| 💎 **Nayeri Club** | Luxury watch storefront & membership · Better Auth, MongoDB, Express API, Capacitor Android app | [Visit site ↗](https://nayeri-club.vercel.app) | Private |
+| 💎 **Nayeri Club** | Luxury watch storefront & membership · Better Auth, MongoDB, Express API, Capacitor Android app | [Visit site ↗](https://nayeri-club.vercel.app) |  |
 | 🌿 **Kiana Khorsand** | Psychotherapy platform · Jalali booking, client/admin dashboards, Better Auth, offline PWA | [Visit site ↗](https://kiana-khorsand.vercel.app) | [GitHub](https://github.com/rezaian-dev/kiana-khorsand) |
 | 🩺 **Doctor Booking** | Medical appointments · Next.js, MongoDB, Redis, Playwright | [Visit site ↗](https://doctor-booking-dusky-nine.vercel.app) | [GitHub](https://github.com/rezaian-dev/doctor-booking) |
 | 🏠 **Saghfinoo** | RTL real-estate platform · React, Vite, interactive maps | [Visit site ↗](https://saghfinoo.netlify.app) | [GitHub](https://github.com/rezaian-dev/saghfinoo) |
-| 👗 **Malli Kids** | Children's clothing store · RSC, ISR, Better Auth | [Visit site ↗](https://mallikids.ir) | Private client work |
+| 👗 **Malli Kids** | Children's clothing store · RSC, ISR, Better Auth | [Visit site ↗](https://mallikids.ir) |  |
 | 🛒 **ShoppingCart** | Responsive TypeScript shopping cart · Bootstrap 5 | [Visit site ↗](https://rezaian-dev.github.io/shopping-cart-ts) | [GitHub](https://github.com/rezaian-dev/shopping-cart-ts) |
 
 <div align="center">
@@ -73,7 +73,7 @@ The full stories, screenshots and numbers live on the portfolio — here's the s
 
 ## 📚 The handbooks I wish I'd had earlier
 
-Six Persian guides available to read online — project-based, obsessed with the *why*, not just the *how*.
+Seven Persian guides available to read online — project-based, obsessed with the *why*, not just the *how*.
 
 <div align="center">
   <a href="https://rezaian-dev.github.io/typescript-persian-guide/"><img src="public/images/projects/ts-guide.jpg" alt="TypeScript Persian Reference — 40 chapters" width="220" /></a>
@@ -97,6 +97,7 @@ Six Persian guides available to read online — project-based, obsessed with the
 | **React 19.2** | 37 | [Read ↗](https://rezaian-dev.github.io/react-19-persian-guide/) | [Source](https://github.com/rezaian-dev/react-19-persian-guide) |
 | **Next.js 16** | 37 | [Read ↗](https://rezaian-dev.github.io/nextjs-16-persian-guide/) | [Source](https://github.com/rezaian-dev/nextjs-16-persian-guide) |
 | **Git & GitHub 2026** | 36 | [Read ↗](https://rezaian-dev.github.io/git-github-persian-guide/) | [Source](https://github.com/rezaian-dev/git-github-persian-guide) |
+| **Dev Bridge — From Code to Contract** | 30 | [Read online ↗](https://rezaian-dev.github.io/dev-bridge/) | [Source](https://github.com/rezaian-dev/dev-bridge) |
 
 
 <br />
