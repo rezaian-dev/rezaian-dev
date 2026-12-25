@@ -16,26 +16,26 @@ const icons: Record<string, LucideIcon> = {
 export default function Highlights({ c }: { c: Content }) {
   const h = c.highlights;
   return (
-    <section id="highlights" className="relative py-24 md:py-32">
+    <section id="highlights" className="relative py-14 sm:py-16 md:py-20 lg:py-24">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading eyebrow={h.eyebrow} title={h.title} description={h.description} />
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2">
           {h.items.map((item, i) => {
             const Icon = icons[item.icon];
             return (
               <Reveal key={item.title} delay={i * 0.08} as="article">
-                <GlowCard className="group h-full p-7">
+                <GlowCard className="group h-full p-5 sm:p-6">
                   <div className="flex items-center justify-between">
-                    <span className="grid size-12 place-items-center rounded-2xl bg-gradient-to-br from-brand/25 to-brand-2/20 text-brand transition-transform duration-500 group-hover:rotate-6 group-hover:scale-110">
+                    <span className="grid size-10 place-items-center rounded-2xl sm:size-12 bg-gradient-to-br from-brand/25 to-brand-2/20 text-brand transition-transform duration-500 group-hover:rotate-6 group-hover:scale-110">
                       <Icon className="size-6" />
                     </span>
                     <Badge variant="outline" className="h-auto rounded-full px-3 py-1 text-muted-foreground">
                       {item.project}
                     </Badge>
                   </div>
-                  <h3 className="mt-5 text-lg font-bold text-foreground md:text-xl">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-8 text-foreground/80">{item.text}</p>
+                  <h3 className="mt-4 text-base font-bold text-foreground sm:text-lg md:text-xl">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-7 text-foreground/80">{item.text}</p>
                 </GlowCard>
               </Reveal>
             );

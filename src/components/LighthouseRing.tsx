@@ -34,8 +34,8 @@ export default function LighthouseRing({ label, value, delay = 0 }: Props) {
   const color = value >= 90 ? "#22c55e" : value >= 50 ? "#f59e0b" : "#ef4444";
 
   return (
-    <div ref={ref} className="flex flex-col items-center gap-3">
-      <div className="relative size-24">
+    <div ref={ref} className="flex flex-col items-center gap-2">
+      <div className="relative size-20 sm:size-24">
         <svg viewBox="0 0 80 80" className="size-full -rotate-90">
           <circle cx="40" cy="40" r={R} fill="none" className="stroke-foreground/10" strokeWidth="6" />
           <circle
@@ -45,7 +45,7 @@ export default function LighthouseRing({ label, value, delay = 0 }: Props) {
             strokeDashoffset={C}
           />
         </svg>
-        <span ref={num} className="ltr absolute inset-0 grid place-items-center text-2xl font-black text-foreground">0</span>
+        <span ref={num} className="ltr absolute inset-0 grid place-items-center text-xl font-black text-foreground sm:text-2xl">0</span>
       </div>
       <span className="ltr text-xs font-medium text-muted-foreground">{label}</span>
     </div>

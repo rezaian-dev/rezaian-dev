@@ -27,7 +27,7 @@ export default function Footer({ c, locale }: { c: Content; locale: Locale }) {
   );
 
   return (
-    <footer className="relative mt-20 overflow-hidden">
+    <footer className="relative mt-12 overflow-hidden md:mt-16">
       {/* ✨ Soft brand light and a precise top rule */}
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand/70 to-transparent"
@@ -38,8 +38,8 @@ export default function Footer({ c, locale }: { c: Content; locale: Locale }) {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 pt-14 pb-8 md:px-6 md:pt-16">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr] lg:gap-12">
+      <div className="relative mx-auto max-w-6xl px-4 pb-8 pt-10 md:px-6 md:pt-14">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr] lg:gap-10">
           {/* 🏷️ Brand */}
           <div className="md:col-span-2 lg:col-span-1">
             <a
@@ -118,7 +118,7 @@ export default function Footer({ c, locale }: { c: Content; locale: Locale }) {
         </div>
 
         {/* ⚖️ Bottom bar */}
-        <div className="mt-10 overflow-hidden rounded-2xl border border-border/70 bg-card/45 shadow-sm">
+        <div className="mt-8 overflow-hidden rounded-2xl border border-border/70 bg-card/45 shadow-sm">
           <div className="flex flex-col items-center justify-between gap-3 px-4 py-4 text-center text-xs text-muted-foreground sm:flex-row sm:px-5 sm:text-start">
             <p>
               © {year} {c.hero.name} <span className="mx-1 text-border">·</span> {f.rights}

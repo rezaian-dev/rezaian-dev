@@ -16,7 +16,7 @@ export default function GlowCard({ children, className }: Props) {
   return (
     <Card
       onMouseMove={onMove}
-      className={cn("glow-card glass hover-lift block gap-0 rounded-3xl py-0 text-base ring-0", className)}
+      className={cn("glow-card glass hover-lift block gap-0 rounded-2xl py-0 sm:rounded-3xl text-base ring-0", className)}
     >
       {children}
     </Card>
