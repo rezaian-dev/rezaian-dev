@@ -28,7 +28,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Background />
       <TechSprite />
       <Navbar locale={locale} c={chrome} />
-      <Hero c={c} />
+      <Hero c={c} locale={locale} />
       <About c={c} />
       <Projects c={c} />
       <Work c={c} />
@@ -37,7 +37,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Books c={c} />
       <Skills c={c} />
       <Highlights c={c} />
-      <Contact c={c} />
+      <Contact c={c} locale={locale} />
       <Footer c={c} locale={locale} />
     </main>
   );

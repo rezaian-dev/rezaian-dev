@@ -4,13 +4,24 @@ export const locales = ["fa", "en"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "fa";
 
+/** The two PDF editions are generated from the same resume source. */
+export const resumeFiles: Record<Locale, string> = {
+  fa: "/MohammadReza_Rezaian_Resume_FA.pdf",
+  en: "/MohammadReza_Rezaian_Resume_EN.pdf",
+};
+
+export function getResumeLink(locale: Locale): string {
+  return resumeFiles[locale];
+}
+
 export const links = {
   github: "https://github.com/rezaian-dev",
   linkedin: "https://www.linkedin.com/in/mr-rezaian",
   telegram: "https://t.me/rezaian_dev",
   email: "mrezaian.dev@gmail.com",
   phone: "+989018106646",
-  resume: "/MohammadReza_Rezaian_Resume.pdf",
+  // Backwards-compatible alias for the Persian edition.
+  resume: resumeFiles.fa,
   photo: "/images/profile.jpg",
 };
 

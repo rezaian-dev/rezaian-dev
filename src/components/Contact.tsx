@@ -2,10 +2,10 @@ import { Download, Mail, Phone, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin } from "@/components/shared/BrandIcons";
 import Reveal from "@/components/shared/Reveal";
-import { links, type Content } from "@/data/content";
+import { getResumeLink, links, type Content, type Locale } from "@/data/content";
 
 // 📬 CTA card with all contact channels
-export default function Contact({ c }: { c: Content }) {
+export default function Contact({ c, locale }: { c: Content; locale: Locale }) {
   const t = c.contact;
   const channels = [
     { label: t.channels.email, value: links.email, href: `mailto:${links.email}`, icon: Mail },
@@ -42,7 +42,7 @@ export default function Contact({ c }: { c: Content }) {
                     </a>
                   </Button>
                   <Button asChild size="lg" variant="outline" className="btn-glow h-11 w-full gap-2 rounded-full bg-background/50 px-6 text-sm @md:w-auto">
-                    <a href={links.resume} download>
+                    <a href={getResumeLink(locale)} download>
                       <Download data-icon="inline-start" />
                       {c.ui.downloadResume}
                     </a>

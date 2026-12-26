@@ -2,12 +2,11 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/shared/ThemeToggle";
 import LangToggle from "@/components/shared/LangToggle";
 import MobileMenu from "@/components/shared/MobileMenu";
-import { links, type Content, type Locale } from "@/data/content";
+import { type Content, type Locale } from "@/data/content";
 import { cn } from "@/lib/utils";
 
 // 🧩 Only the slices the navbar needs — keeps the RSC payload small
@@ -62,13 +61,6 @@ export default function Navbar({ locale, c }: Props) {
         <div className="flex items-center gap-1.5 md:gap-2">
           <LangToggle locale={locale} label={c.ui.language} />
           <ThemeToggle ui={c.ui} />
-          <Button asChild size="lg" className="hidden rounded-full px-4 btn-glow md:inline-flex">
-            <a href={links.resume} download>
-              <Download data-icon="inline-start" />
-              {c.ui.resume}
-            </a>
-          </Button>
-
           {/* 📱 Mobile menu */}
           <MobileMenu locale={locale} c={c} />
         </div>

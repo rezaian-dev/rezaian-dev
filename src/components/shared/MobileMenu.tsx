@@ -7,7 +7,7 @@ import { ArrowUpRight, Download, Mail, MapPin, Send, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin } from "@/components/shared/BrandIcons";
 import TehranClock from "@/components/shared/TehranClock";
-import { links, type Content, type Locale } from "@/data/content";
+import { getResumeLink, links, type Content, type Locale } from "@/data/content";
 import { blurData } from "@/data/blur";
 import { cn } from "@/lib/utils";
 import { scrollToHash } from "@/lib/scroll";
@@ -245,7 +245,7 @@ export default function MobileMenu({ locale, c }: Props) {
                   </div>
 
                   <Button asChild size="lg" className="relative mt-4 w-full rounded-2xl btn-glow">
-                    <a href={links.resume} download>
+                    <a href={getResumeLink(locale)} download>
                       <Download data-icon="inline-start" />
                       {c.ui.downloadResume}
                     </a>

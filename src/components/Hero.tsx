@@ -4,11 +4,11 @@ import { ArrowDown, Download, MapPin, Send, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Github, Linkedin } from "@/components/shared/BrandIcons";
-import { links, type Content } from "@/data/content";
+import { getResumeLink, links, type Content, type Locale } from "@/data/content";
 import { blurData } from "@/data/blur";
 
 // 🎞️ Staggered entrance via CSS (`.rise` + delay) — zero client JS above the fold
-export default function Hero({ c }: { c: Content }) {
+export default function Hero({ c, locale }: { c: Content; locale: Locale }) {
   const h = c.hero;
   const socials = [
     { href: links.github, icon: Github, label: "GitHub" },
@@ -62,7 +62,7 @@ export default function Hero({ c }: { c: Content }) {
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="btn-glow h-11 w-full gap-2 rounded-full bg-card/80 px-6 text-sm @md:w-auto">
-              <a href={links.resume} download>
+              <a href={getResumeLink(locale)} download>
                 <Download data-icon="inline-start" />
                 {c.ui.downloadResume}
               </a>

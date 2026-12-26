@@ -1,0 +1,251 @@
+<!DOCTYPE html><html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta name="author" content="Mohammad Reza Rezaian"/><meta name="description" content="Mohammad Reza Rezaian — Resume"/><title>Mohammad Reza Rezaian — Resume</title><style>
+@font-face { font-family: Vazirmatn; src: url("../src/fonts/Vazirmatn.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: Inter; src: url("../src/fonts/Inter.woff2") format("woff2"); font-weight: 100 900; }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { color: #172033; background: #f5f7fb; font-family: Vazirmatn, Inter, sans-serif; font-size: 8pt; line-height: 1.55; }
+html[lang="en"] body { font-family: Inter, Vazirmatn, sans-serif; }
+a { color: inherit; text-decoration: none; }
+.latin { font-family: Inter, Vazirmatn, sans-serif; direction: ltr; unicode-bidi: isolate; }
+.page { width: 210mm; height: 297mm; padding: 8mm 11mm 10mm; position: relative; overflow: hidden; page-break-after: always; background: #f5f7fb; }
+.page:last-child { page-break-after: auto; }
+.hero { height: 59mm; padding: 4mm; border-radius: 4mm; position: relative; overflow: hidden; color: #fff; background: #0b1024; box-shadow: 0 2mm 5mm rgba(15,23,42,.16); }
+.hero-bg, .hero-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-bg { object-fit: cover; opacity: .72; }
+.hero-shade { background: linear-gradient(90deg,rgba(7,12,28,.28),rgba(7,12,28,.68)); }
+.hero-top { position: relative; z-index: 1; display: flex; direction: ltr; align-items: center; gap: 4mm; height: 28mm; }
+.portrait { width: 23mm; height: 23mm; flex: none; border-radius: 50%; object-fit: cover; object-position: center 30%; border: .8mm solid #a5b4fc; box-shadow: 0 0 0 1mm rgba(99,102,241,.25); }
+.identity { flex: 1; min-width: 0; }
+[dir="rtl"] .identity { text-align: right; }
+[dir="ltr"] .identity { text-align: left; }
+.eyebrow { font-family: Inter, sans-serif; direction: ltr; font-size: 5.8pt; font-weight: 700; letter-spacing: 1.3pt; color: #67e8f9; }
+h1 { margin: .8mm 0 .5mm; font-size: 19pt; line-height: 1.2; font-weight: 800; letter-spacing: -.3pt; }
+.role { color: #e0e7ff; font-size: 8pt; }
+.role .latin { color: #67e8f9; font-weight: 700; }
+.hero-tagline { margin-top: 1mm; color: #c7d2fe; font-size: 6.2pt; }
+.contact-table { position: relative; z-index: 1; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 1.5mm; margin: 2mm -1.5mm 0; direction: ltr; }
+.contact-table td { width: 25%; padding: 0; vertical-align: top; }
+.contact-chip { display: block; height: 8mm; padding: 1mm 1.3mm; border: .22mm solid rgba(255,255,255,.22); border-radius: 2mm; background: rgba(15,23,42,.55); color: #fff; white-space: nowrap; }
+.contact-icon { display: inline-block; width: 5mm; height: 5mm; border-radius: 1.4mm; text-align: center; line-height: 5mm; vertical-align: middle; margin-right: 1mm; }
+.contact-icon img { width: 3.2mm; height: 3.2mm; vertical-align: middle; }
+.contact-label { display: inline-block; vertical-align: middle; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; text-align: left; font-size: 4.8pt; }
+.contact-label.rtl { font-family: Vazirmatn, sans-serif; direction: rtl; text-align: right; font-size: 5.2pt; }
+.github-bg { background: #24292f; } .linkedin-bg { background: #0a66c2; } .telegram-bg { background: #26a5e4; } .gmail-bg { background: #ea4335; } .maps-bg { background: #4285f4; } .portfolio-bg { background: #eef2ff; } .phone-bg { background: #6366f1; }
+.availability { background: rgba(16,185,129,.18); border-color: rgba(52,211,153,.42); }
+.status-dot { display: inline-block; width: 2mm; height: 2mm; border-radius: 50%; background: #34d399; vertical-align: middle; margin-right: 1mm; }
+.section { margin-top: 3mm; }
+.section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2mm; }
+.section-title { display: flex; align-items: center; font-size: 10.5pt; font-weight: 800; color: #1e293b; }
+.section-title::before { content: ""; width: 1mm; height: 5mm; margin-left: 1.7mm; border-radius: 2mm; background: linear-gradient(#6366f1,#22d3ee); }
+.section-en { font-family: Inter, sans-serif; direction: ltr; font-size: 5.2pt; font-weight: 700; letter-spacing: 1pt; color: #94a3b8; }
+.profile-row { display: flex; align-items: stretch; direction: rtl; }
+[dir="ltr"] .profile-row { direction: ltr; }
+.summary-card { width: 62%; padding: 2.5mm 3mm; border: .22mm solid #dbe4f0; border-radius: 3mm; background: linear-gradient(135deg,#fff,#eef2ff); }
+.mini-label { font-family: Inter, sans-serif; direction: ltr; text-align: right; font-size: 5.2pt; font-weight: 700; letter-spacing: 1pt; color: #6366f1; }
+.summary-card p { margin: .8mm 0 0; color: #475569; font-size: 6.6pt; line-height: 1.65; }
+.stats { width: 36%; display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin-right: 2mm; }
+[dir="ltr"] .stats { margin-right: 0; margin-left: 2mm; }
+.stat { height: 12mm; padding: 1.2mm; border: .22mm solid #dbe4f0; border-radius: 2.5mm; background: #fff; text-align: center; }
+.stat strong { display: block; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 12pt; line-height: 1; color: #4f46e5; }
+.stat span { display: block; margin-top: .6mm; color: #64748b; font-size: 5.2pt; }
+.skill-grid { display: flex; gap: 3mm; }
+.skill-card { width: 32.2%; height: 34mm; padding: 2.2mm; border: .22mm solid #dbe4f0; border-radius: 3mm; background: #fff; }
+.skill-card h3 { margin: 0 0 1.4mm; display: flex; align-items: center; justify-content: center; direction: ltr; font-family: Inter, Vazirmatn, sans-serif; font-size: 6.8pt; color: #334155; }
+.skill-card h3 img { width: 3.2mm; height: 3.2mm; margin-right: 1mm; }
+.chips { display: flex; flex-wrap: wrap; gap: .8mm; justify-content: center; direction: ltr; }
+.chip { display: inline-flex; align-items: center; justify-content: center; min-height: 4.5mm; padding: .35mm 1mm; border: .2mm solid #e2e8f0; border-radius: 4mm; background: #f8fafc; color: #475569; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 4.8pt; line-height: 1.2; white-space: nowrap; }
+.chip img { width: 2.3mm; height: 2.3mm; margin-right: .6mm; }
+.project-grid, .book-grid { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.project-cell { width: 50%; padding: 0 1.2mm 2mm; vertical-align: top; }
+.project-card { height: 60mm; overflow: hidden; border: .22mm solid #dbe4f0; border-radius: 3mm; background: #fff; box-shadow: 0 1mm 2.5mm rgba(30,41,59,.07); }
+.project-cover { height: 19.5mm; position: relative; overflow: hidden; background: #172033; }
+.project-cover-image, .project-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+.project-cover-image { object-fit: cover; opacity: .3; filter: brightness(.65) saturate(.75); }
+.project-shade { background: linear-gradient(135deg,rgba(7,12,28,.28),rgba(7,12,28,.62)); }
+.project-cover-content { position: relative; z-index: 2; display: flex; align-items: center; gap: 2mm; height: 100%; padding: 2mm 2.5mm; }
+.project-logo { width: 8mm; height: 8mm; flex: none; object-fit: contain; border: .22mm solid rgba(255,255,255,.5); border-radius: 2mm; background: #fff; }
+.project-heading { flex: 1; min-width: 0; }
+.project-name { color: #fff; font-size: 8.5pt; font-weight: 800; line-height: 1.2; }
+.project-type { display: inline-block; margin-top: .5mm; padding: .25mm 1mm; border-radius: 3mm; color: #fff; background: rgba(255,255,255,.18); font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 4.5pt; }
+.project-index { position: absolute; z-index: 2; bottom: 1mm; left: 2.5mm; direction: ltr; color: rgba(255,255,255,.75); font-family: Inter, sans-serif; font-size: 4pt; font-weight: 700; letter-spacing: .6pt; }
+.project-body { height: 39.5mm; padding: 2mm 2.5mm; display: flex; flex-direction: column; }
+.project-desc { height: 10mm; margin: 0 0 1mm; color: #475569; font-size: 6.3pt; line-height: 1.45; overflow: hidden; }
+.project-body .chips { height: 9mm; justify-content: flex-start; overflow: hidden; }
+.project-body .chip { min-height: 4mm; padding: .25mm .8mm; font-size: 4.3pt; }
+.project-body .chip img { width: 2mm; height: 2mm; }
+.project-links { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: auto; border-top: .2mm solid #edf2f7; }
+.project-links td { padding-top: .8mm; vertical-align: middle; }
+.project-links td:first-child { text-align: right; } .project-links td:last-child { text-align: left; }
+.project-links a { color: var(--accent); font-size: 5.1pt; font-weight: 700; }
+.project-links a::after { content: " ↗"; font-family: Inter, sans-serif; direction: ltr; }
+.project-links .online-only { text-align: right !important; }
+.page-two-topline { height: .8mm; margin-bottom: 2mm; border-radius: 2mm; background: linear-gradient(90deg,#6366f1,#22d3ee,transparent); }
+.book-cell { width: 33.333%; padding: 0 1mm 2mm; vertical-align: top; }
+.book-card { height: 34mm; padding: 2mm; display: flex; gap: 2mm; overflow: hidden; border: .22mm solid rgba(148,163,184,.35); border-radius: 3mm; background: linear-gradient(135deg,var(--book-dark),#1e1b4b); color: #fff; }
+.book-cover { width: 14mm; height: 21mm; flex: none; object-fit: cover; border: .25mm solid rgba(255,255,255,.4); border-radius: 1.2mm; }
+.book-info { flex: 1; min-width: 0; }
+.book-title { color: #fff; font-size: 5.7pt; font-weight: 800; line-height: 1.3; }
+.book-chapters { margin-top: .4mm; color: var(--book-accent); font-size: 4.9pt; font-weight: 700; }
+.book-desc { height: 8mm; margin-top: .5mm; color: #cbd5e1; font-size: 5pt; line-height: 1.35; overflow: hidden; }
+.book-links { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: .5mm; }
+.book-links td { padding: 0; }
+.book-links a { color: #a5f3fc; font-size: 4.4pt; line-height: 1.3; }
+.book-links a::after { content: " ↗"; font-family: Inter, sans-serif; direction: ltr; }
+.featured-book-cell { width: 100% !important; padding: 0 0 2mm !important; }
+.book-card.featured { height: 30mm; background: linear-gradient(110deg,#0f172a,#164e63 58%,#4f46e5); }
+.book-card.featured .book-cover { width: 16mm; height: 22mm; }
+.book-card.featured .book-title { font-size: 6.4pt; }
+.book-card.featured .book-desc { height: 6mm; }
+.bottom-row { display: flex; justify-content: space-between; gap: 3mm; margin-top: 2mm; }
+.bottom-card { width: 49%; min-height: 41mm; padding: 2.5mm 3mm; border: .22mm solid #dbe4f0; border-radius: 3mm; background: #fff; }
+.bottom-card h3 { margin: 0 0 1.2mm; display: flex; align-items: center; font-size: 8pt; color: #1e293b; }
+.bottom-card h3 img { width: 3.5mm; height: 3.5mm; margin-right: 1.2mm; }
+.education-degree { color: #4f46e5; font-size: 7pt; font-weight: 800; }
+.education-school { margin-top: .5mm; color: #64748b; font-size: 5.8pt; }
+.language-row { display: flex; align-items: center; justify-content: space-between; gap: 2mm; margin-top: 1.2mm; }
+.language-main { flex: 1; }
+.language-name { font-size: 6pt; font-weight: 700; }
+.language-level { color: #64748b; font-size: 5pt; white-space: nowrap; }
+.language-track { height: 1.1mm; margin-top: .5mm; border-radius: 2mm; background: #e2e8f0; overflow: hidden; }
+.language-fill { height: 100%; border-radius: 2mm; background: linear-gradient(90deg,#6366f1,#22d3ee); }
+.principle { display: flex; align-items: flex-start; margin-top: 1.2mm; }
+.principle:first-of-type { margin-top: 0; }
+.principle-number { width: 4.5mm; height: 4.5mm; flex: none; margin-right: 1.3mm; border-radius: 50%; background: #eef2ff; color: #4f46e5; text-align: center; line-height: 4.5mm; font-family: Inter, sans-serif; font-size: 5pt; font-weight: 800; }
+.principle-title { font-size: 5.8pt; font-weight: 800; color: #334155; }
+.principle-text { color: #64748b; font-size: 5pt; line-height: 1.4; }
+.highlight-grid { display: flex; justify-content: space-between; gap: 2mm; }
+.highlight-card { width: 24%; min-height: 25mm; padding: 2mm 1.2mm; border: .22mm solid #dbe4f0; border-radius: 3mm; background: linear-gradient(135deg,#fff,#eef2ff); text-align: center; }
+.highlight-card strong { display: block; font-family: Inter, Vazirmatn, sans-serif; direction: ltr; font-size: 13pt; line-height: 1; color: #4f46e5; }
+.highlight-card span { display: block; margin-top: .6mm; color: #475569; font-size: 5.3pt; font-weight: 700; }
+.highlight-card small { display: block; margin-top: .4mm; color: #94a3b8; font-size: 4.6pt; }
+.footer { position: absolute; bottom: 4mm; left: 11mm; right: 11mm; text-align: center; }
+.page-number { display: inline-block; direction: ltr; unicode-bidi: isolate; padding: .5mm 2mm; border: .2mm solid #dbe4f0; border-radius: 4mm; background: #fff; color: #64748b; font-size: 6pt; }
+</style></head><body><section class="page page-one">
+      <header class="hero"><img class="hero-bg" src="assets/header-3d-background.png" alt=""/><span class="hero-shade"></span>
+        <div class="hero-top"><img class="portrait" src="assets/avatar-wide.jpg" alt="Mohammad Reza Rezaian"/><div class="identity"><div class="eyebrow">FRONT-END ENGINEER</div><h1>Mohammad Reza Rezaian</h1><div class="role"><span class="latin">React &amp; Next.js</span><span> · </span>Front-End Engineer</div><div class="hero-tagline">Fast, clean and maintainable products — from idea to deployment.</div></div></div>
+        <table class="contact-table" aria-label="Contact"><tr><td><a class="contact-chip github-bg" href="https://github.com/rezaian-dev"><span class="contact-icon github-bg"><img alt="" src="assets/github.svg"/></span><span class="contact-label">github.com/rezaian-dev</span></a></td><td><a class="contact-chip portfolio-bg" href="https://rezaian-dev.vercel.app/fa"><span class="contact-icon portfolio-bg"><img alt="" src="assets/portfolio-mr.png"/></span><span class="contact-label">rezaian-dev.vercel.app</span></a></td><td><a class="contact-chip phone-bg" href="tel:+989018106646"><span class="contact-icon phone-bg"><img alt="" src="assets/phone.svg"/></span><span class="contact-label">+98 901 810 6646</span></a></td><td><a class="contact-chip gmail-bg" href="mailto:mrezaian.dev@gmail.com"><span class="contact-icon gmail-bg"><img alt="" src="assets/gmail.svg"/></span><span class="contact-label">mrezaian.dev@gmail.com</span></a></td></tr><tr><td><a class="contact-chip maps-bg" href="https://www.google.com/maps/search/?api=1&amp;query=Karaj%2C%20Iran"><span class="contact-icon maps-bg"><img alt="" src="assets/googlemaps.svg"/></span><span class="contact-label">Karaj, Iran</span></a></td><td><a class="contact-chip telegram-bg" href="https://t.me/rezaian_dev"><span class="contact-icon telegram-bg"><img alt="" src="assets/telegram.svg"/></span><span class="contact-label">t.me/rezaian_dev</span></a></td><td><a class="contact-chip linkedin-bg" href="https://www.linkedin.com/in/mr-rezaian"><span class="contact-icon linkedin-bg"><img alt="" src="assets/linkedin.svg"/></span><span class="contact-label">linkedin.com/in/mr-rezaian</span></a></td><td><a class="contact-chip availability-bg" href="mailto:mrezaian.dev@gmail.com"><span class="contact-icon availability-bg"><span class="status-dot"></span></span><span class="contact-label">Open to work · Remote or on-site</span></a></td></tr></table>
+      </header>
+      <section class="section profile-section"><div class="profile-row"><div class="summary-card"><div class="mini-label">PROFILE</div><p>Front-end engineer with 3+ years of experience building real products with React, Next.js and TypeScript — from idea to deployment and testing. I care about clean code, performance, accessibility and a complete Persian/RTL experience.</p></div><div class="stats"><div class="stat"><strong>3+</strong><span>Years of experience</span></div><div class="stat"><strong>6</strong><span>Live projects</span></div><div class="stat"><strong>7</strong><span>Persian technical guides</span></div><div class="stat"><strong>100</strong><span>SEO score</span></div></div></div></section>
+      <section class="section"><div class="section-head"><div class="section-title">Core skills</div><div class="section-en">CORE STACK</div></div><div class="skill-grid"><div class="skill-card"><h3><img alt="" src="assets/tech/code.svg"/>Frontend</h3><div class="chips"><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/javascript.svg"/>JavaScript</span><span class="chip"><img alt="" src="assets/tech/tailwindcss.svg"/>Tailwind CSS</span><span class="chip"><img alt="" src="assets/tech/shadcnui.svg"/>shadcn/ui</span><span class="chip"><img alt="" src="assets/tech/mui.svg"/>MUI</span><span class="chip"><img alt="" src="assets/tech/rtl.svg"/>RTL</span></div></div><div class="skill-card"><h3><img alt="" src="assets/tech/api.svg"/>State &amp; Data</h3><div class="chips"><span class="chip"><img alt="" src="assets/tech/swr.svg"/>SWR</span><span class="chip"><img alt="" src="assets/tech/reacthookform.svg"/>React Hook Form</span><span class="chip"><img alt="" src="assets/tech/zod.svg"/>Zod</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/redis.svg"/>Redis</span></div></div><div class="skill-card"><h3><img alt="" src="assets/tech/git.svg"/>Backend &amp; Quality</h3><div class="chips"><span class="chip"><img alt="" src="assets/tech/api.svg"/>API Routes</span><span class="chip"><img alt="" src="assets/tech/express.svg"/>Express</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/capacitor.svg"/>Capacitor</span><span class="chip"><img alt="" src="assets/tech/vite.svg"/>Vite</span><span class="chip"><img alt="" src="assets/tech/playwright.svg"/>Playwright</span><span class="chip"><img alt="" src="assets/tech/git.svg"/>Git</span></div></div></div></section>
+      <section class="section"><div class="section-head"><div class="section-title">Selected projects</div><div class="section-en">SELECTED WORK</div></div><table class="project-grid" aria-label="Selected projects"><tr><td class="project-cell"><article class="project-card" style="--accent:#8b5cf6">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/nayeri-club.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/nayeri.png" alt=""/>
+          <div class="project-heading"><div class="project-name">Nayeri Club</div><div class="project-type">Full-Stack · E-commerce</div></div>
+        </div>
+        <span class="project-index">01 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Luxury watch storefront with membership, orders, warranty tracking and an Android app.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/capacitor.svg"/>Capacitor</span></div>
+        <table class="project-links"><tr><td colspan="2" class="online-only"><a href="https://nayeri-club.vercel.app">Live site</a></td></tr></table>
+      </div>
+    </article></td><td class="project-cell"><article class="project-card" style="--accent:#3b82f6">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/doctor-booking.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/doctor.png" alt=""/>
+          <div class="project-heading"><div class="project-name">Doctor Booking</div><div class="project-type">Production · Healthcare</div></div>
+        </div>
+        <span class="project-index">02 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Medical appointments with a Jalali calendar, OTP, admin dashboard and Playwright tests.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/redis.svg"/>Redis</span><span class="chip"><img alt="" src="assets/tech/playwright.svg"/>Playwright</span></div>
+        <table class="project-links"><tr><td><a href="https://doctor-booking-dusky-nine.vercel.app">Live site</a></td><td><a href="https://github.com/rezaian-dev/doctor-booking">Source</a></td></tr></table>
+      </div>
+    </article></td></tr><tr><td class="project-cell"><article class="project-card" style="--accent:#0d9488">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/kiana-khorsand.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/kiana.png" alt=""/>
+          <div class="project-heading"><div class="project-name">Kiana Khorsand</div><div class="project-type">Healthcare · PWA</div></div>
+        </div>
+        <span class="project-index">03 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Psychotherapy platform with Jalali booking, user/admin dashboards and offline PWA support.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/pwa.svg"/>PWA</span></div>
+        <table class="project-links"><tr><td><a href="https://kiana-khorsand.vercel.app">Live site</a></td><td><a href="https://github.com/rezaian-dev/kiana-khorsand">Source</a></td></tr></table>
+      </div>
+    </article></td><td class="project-cell"><article class="project-card" style="--accent:#a855f7">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/malli-kids.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/malli.png" alt=""/>
+          <div class="project-heading"><div class="project-name">Malli Kids</div><div class="project-type">E-commerce · RTL</div></div>
+        </div>
+        <span class="project-index">04 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Children&#x27;s clothing store with customer accounts, cart and an admin dashboard.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/nextdotjs.svg"/>Next.js 16</span><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 19</span><span class="chip"><img alt="" src="assets/tech/betterauth.svg"/>Better Auth</span><span class="chip"><img alt="" src="assets/tech/mongodb.svg"/>MongoDB</span></div>
+        <table class="project-links"><tr><td colspan="2" class="online-only"><a href="https://mallikids.ir">Live site</a></td></tr></table>
+      </div>
+    </article></td></tr></table></section>
+      <footer class="footer"><span class="page-number" dir="ltr">1 / 2</span></footer>
+    </section><section class="page page-two"><div class="page-two-topline"></div>
+      <section class="section"><div class="section-head"><div class="section-title">More projects</div><div class="section-en">MORE WORK</div></div><table class="project-grid" aria-label="More projects"><tr><td class="project-cell"><article class="project-card" style="--accent:#f97316">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/saghfinoo.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/saghfinoo.png" alt=""/>
+          <div class="project-heading"><div class="project-name">Saghfinoo</div><div class="project-type">Front-End · Real Estate</div></div>
+        </div>
+        <span class="project-index">05 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">RTL real-estate platform with advanced search, multi-step listings and an interactive map.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/react.svg"/>React 18</span><span class="chip"><img alt="" src="assets/tech/vite.svg"/>Vite</span><span class="chip"><img alt="" src="assets/tech/mui.svg"/>MUI</span><span class="chip"><img alt="" src="assets/tech/leaflet.svg"/>Leaflet</span></div>
+        <table class="project-links"><tr><td><a href="https://saghfinoo.netlify.app">Live site</a></td><td><a href="https://github.com/rezaian-dev/saghfinoo">Source</a></td></tr></table>
+      </div>
+    </article></td><td class="project-cell"><article class="project-card" style="--accent:#0ea5e9">
+      <div class="project-cover">
+        <img class="project-cover-image" src="../public/images/projects/shopping-cart.jpg" alt=""/>
+        <span class="project-shade"></span>
+        <div class="project-cover-content">
+          <img class="project-logo" src="assets/project-logos/shoppingcart.png" alt=""/>
+          <div class="project-heading"><div class="project-name">ShoppingCart</div><div class="project-type">Open Source</div></div>
+        </div>
+        <span class="project-index">06 / SELECTED</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Modular shopping cart with strict TypeScript and real-time totals.</p>
+        <div class="chips small"><span class="chip"><img alt="" src="assets/tech/typescript.svg"/>TypeScript</span><span class="chip"><img alt="" src="assets/tech/webpack.svg"/>Webpack</span><span class="chip"><img alt="" src="assets/tech/bootstrap.svg"/>Bootstrap 5</span></div>
+        <table class="project-links"><tr><td><a href="https://rezaian-dev.github.io/shopping-cart-ts">Live site</a></td><td><a href="https://github.com/rezaian-dev/shopping-cart-ts">Source</a></td></tr></table>
+      </div>
+    </article></td></tr></table></section>
+      <section class="section"><div class="section-head"><div class="section-title">Technical writing &amp; resources</div><div class="section-en">PERSIAN HANDBOOKS</div></div><table class="book-grid" aria-label="Technical writing &amp; resources"><tr><td class="book-cell"><article class="book-card" style="--book-accent:#c4b5fd;--book-dark:#111827">
+      <img class="book-cover" src="../public/images/projects/ts-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">TypeScript — Project-Based Guide</div><div class="book-chapters">40 chapters</div><div class="book-desc">From type mental models to production architecture; 220 pages and practical projects.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/typescript-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/typescript-persian-guide">Source</a></td></tr></table></div>
+    </article></td><td class="book-cell"><article class="book-card" style="--book-accent:#fde68a;--book-dark:#1c1917">
+      <img class="book-cover" src="../public/images/projects/js-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">JavaScript ES2025</div><div class="book-chapters">38 chapters</div><div class="book-desc">From scope and closures to the event loop, security and production architecture.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/javascript-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/javascript-persian-guide">Source</a></td></tr></table></div>
+    </article></td><td class="book-cell"><article class="book-card" style="--book-accent:#67e8f9;--book-dark:#082f49">
+      <img class="book-cover" src="../public/images/projects/react-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">React 19.2 — Complete Guide</div><div class="book-chapters">37 chapters</div><div class="book-desc">From components and hooks to Suspense, Compiler and UI architecture.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/react-19-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/react-19-persian-guide">Source</a></td></tr></table></div>
+    </article></td></tr><tr><td class="book-cell"><article class="book-card" style="--book-accent:#93c5fd;--book-dark:#0f172a">
+      <img class="book-cover" src="../public/images/projects/next-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">Next.js 16 — Complete Guide</div><div class="book-chapters">37 chapters</div><div class="book-desc">App Router, Server Components, caching, testing, SEO and deployment.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/nextjs-16-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/nextjs-16-persian-guide">Source</a></td></tr></table></div>
+    </article></td><td class="book-cell"><article class="book-card" style="--book-accent:#fdba74;--book-dark:#292524">
+      <img class="book-cover" src="../public/images/projects/git-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">Git &amp; GitHub 2026</div><div class="book-chapters">36 chapters</div><div class="book-desc">From commit DAG to pull requests, Actions and Copilot.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/git-github-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/git-github-persian-guide">Source</a></td></tr></table></div>
+    </article></td><td class="book-cell"><article class="book-card" style="--book-accent:#c4b5fd;--book-dark:#1e1b4b">
+      <img class="book-cover" src="../public/images/projects/n8n-guide.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">n8n — Reliable Automation</div><div class="book-chapters">26 chapters</div><div class="book-desc">Reliable workflows, APIs, secure deployment and controlled AI.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/n8n-persian-guide/">Read online</a></td><td><a href="https://github.com/rezaian-dev/n8n-persian-guide">Source</a></td></tr></table></div>
+    </article></td></tr><tr><td class="book-cell featured-book-cell" colspan="3"><article class="book-card featured" style="--book-accent:#67e8f9;--book-dark:#0f172a">
+      <img class="book-cover" src="assets/dev-bridge-cover.jpg" alt=""/>
+      <div class="book-info"><div class="book-title">Dev Bridge — From Code to Contract</div><div class="book-chapters">30 chapters · 55 pages</div><div class="book-desc">From finding clients and pricing to contracts, negotiation and professional delivery.</div><table class="book-links"><tr><td><a href="https://rezaian-dev.github.io/dev-bridge/">Read online</a></td><td><a href="https://github.com/rezaian-dev/dev-bridge">Source</a></td></tr></table></div>
+    </article></td></tr></table></section>
+      <div class="bottom-row"><section class="bottom-card"><h3><img alt="" src="assets/tech/education.svg"/>Education &amp; languages</h3><div class="education-degree">B.Sc.</div><div class="education-school">Shahid Shamsipour Technical and Vocational College</div><div class="language-row"><div class="language-main"><div class="language-name">Persian</div><div class="language-track"><div class="language-fill" style="width:100%"></div></div></div><div class="language-level">Native</div></div><div class="language-row"><div class="language-main"><div class="language-name latin">English</div><div class="language-track"><div class="language-fill" style="width:65%"></div></div></div><div class="language-level">Intermediate · B1</div></div></section>
+      <section class="bottom-card"><h3><img alt="" src="assets/tech/code.svg"/>How I work</h3><div class="principle"><div class="principle-number">1</div><div><div class="principle-title">Find the cause, then fix it</div><div class="principle-text">I trace the root cause before applying a patch.</div></div></div><div class="principle"><div class="principle-number">2</div><div><div class="principle-title">Measure quality</div><div class="principle-text">Lighthouse, tests and accessibility — not just a good feeling.</div></div></div><div class="principle"><div class="principle-number">3</div><div><div class="principle-title">Take the Persian web seriously</div><div class="principle-text">RTL, Jalali calendars and Tehran time are part of the product.</div></div></div></section></div>
+      <section class="section"><div class="section-head"><div class="section-title">Impact &amp; quality</div><div class="section-en">IMPACT &amp; QUALITY</div></div><div class="highlight-grid"><div class="highlight-card"><strong>100</strong><span>SEO score</span><small>Doctor Booking · Lighthouse</small></div><div class="highlight-card"><strong>26</strong><span>API routes</span><small>Doctor Booking</small></div><div class="highlight-card"><strong>17</strong><span>Test files</span><small>Playwright</small></div><div class="highlight-card"><strong>17</strong><span>Custom hooks</span><small>Saghfinoo</small></div></div></section>
+      <footer class="footer"><span class="page-number" dir="ltr">2 / 2</span></footer>
+    </section></body></html>
